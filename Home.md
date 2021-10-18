@@ -22,7 +22,7 @@
 22/10 Fredag
 
 ### Members
-[Harry](https://github.com/HarryTheHeath)
-[Ina](https://github.com/InaSLew)
-[Johannes](https://github.com/MustoLini)
-[Oskar](https://github.com/Zargn)
+- [Harry](https://github.com/HarryTheHeath)
+- [Ina](https://github.com/InaSLew)
+- [Johannes](https://github.com/MustoLini)
+- [Oskar](https://github.com/Zargn)
