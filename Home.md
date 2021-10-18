@@ -6,10 +6,12 @@
 - [ ] Camera - Follows player with a small delay
 - [ ] Player can walk forward and backward
 - [ ] Player can rotate left and right
-- [ ] Car - 
-- [ ] Car - 
-- [ ] Car - 
-- [ ] Car - 
+- [ ] Car - player can enter car
+- [ ] Car - player can leave car
+- [ ] Car - car can accelerate
+- [ ] Car - car can break
+- [ ] Car - car can turn
+- [ ] Car - car can drive in reverse
 
 19/10 Tisdag
 
@@ -20,7 +22,7 @@
 22/10 Fredag
 
 ### Members
-[Harry]()
-[Ina]()
-[Johannes]()
-[Oskar]()
+[Harry](https://github.com/HarryTheHeath)
+[Ina](https://github.com/InaSLew)
+[Johannes](https://github.com/MustoLini)
+[Oskar](https://github.com/Zargn)
