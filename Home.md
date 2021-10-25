@@ -1,27 +1,18 @@
-# Welcome to the project Train-In-Vain wiki!
+# Welcome to Train-In-Vain's Small Theft Auto wiki!
 
-### Timeline
-#### 18/10 Måndag
-- [x] Camera - top-down perspective
-- [x] Camera - Follows player with a small delay
-- [x] Player can walk forward and backward
-- [x] Player can rotate left and right
+## About
+Implementing features specified in the [scoring table](https://github.com/forsbergsskola-se/gp21-1018-unity-introduction-smalltheftauto-train-in-vain/blob/main/assignments/small-theft-auto.md), the goal of this project is to present a very simplified version of the original Grand Theft Auto 2; currently including but not limited to
+* top-down camera angle
+* cars for player to drive (or you know, trash, hey I dunno what people wanna do with their cars👀)
+* weapons to use and switch between
+* quests to do
+* crisp pixel art!
 
-19/10 Tisdag
-- [ ] Car - player can enter car
-- [ ] Car - player can leave car
-- [ ] Car - car can accelerate
-- [ ] Car - car can break
-- [ ] Car - car can turn
-- [ ] Car - car can drive in reverse
 
-20/10 Onsdag
+## Progress
+https://progress-bar.dev/66/?title=done
 
-21/10 Torsdag
-
-22/10 Fredag
-
-### Members
+## Members
 - [Harry](https://github.com/HarryTheHeath)
 - [Ina](https://github.com/InaSLew)
 - [Johannes](https://github.com/MustoLini)
