@@ -10,7 +10,7 @@ Implementing features specified in the [scoring table](https://github.com/forsbe
 
 
 ## Progress
-https://progress-bar.dev/66/?title=done
+![](https://progress-bar.dev/66/?title=done)
 
 ## Members
 - [Harry](https://github.com/HarryTheHeath)
