@@ -6,6 +6,7 @@ Implementing features specified in the [scoring table](https://github.com/forsbe
 * cars for player to drive (or you know, trash, hey I dunno what people wanna do with their cars👀)
 * weapons to use and switch between
 * quests to do
+* mini map!
 * crisp pixel art!
 
 
